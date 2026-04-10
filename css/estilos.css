@@ -1,0 +1,160 @@
+html { scroll-behavior: smooth; }
+
+body{
+margin:0;
+font-family:Arial;
+background:linear-gradient(135deg,#595975,#000000);
+color:white;
+}
+
+.hero{
+text-align:center;
+padding:60px;
+background:linear-gradient(135deg,#3a0ca3,#8642b3);
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 30px;
+background:#111;
+position: sticky;
+top: 0;
+z-index: 1000;
+}
+
+.menu{
+display:flex;
+gap:20px;
+list-style:none;
+}
+
+.menu a{
+color:white;
+text-decoration:none;
+}
+
+.seccion{ padding:40px 0; }
+
+.banner{
+width:100%;
+height:300px;
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+margin-bottom:20px;
+border-radius:10px;
+}
+
+.banner-electrica{ background-image:url("../img/bajo preciso.jfif"); }
+.banner-acustica{ background-image:url("../img/acustica.jfif"); }
+.banner-bajo{ background-image:url("../img/bajo.jfif"); }
+.banner-violin{ background-image:url("../img/violin.jfif"); }
+.banner-cello{ background-image:url("../img/cello.jfif"); }
+.banner-sax{ background-image:url("../img/Sax.jfif"); }
+
+.productos{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:20px;
+padding:20px 40px;
+}
+
+.card{
+background:#1e1e2f;
+padding:20px;
+border-radius:12px;
+width:200px;
+display:flex;
+flex-direction:column;
+align-items:center;
+gap:10px;
+transition: transform 0.3s ease;
+}
+
+.card:hover{ transform:scale(1.05); }
+
+.card img{
+width:100%;
+height:200px;
+object-fit:contain;
+border-radius:10px;
+border:5px solid #8642b3;
+}
+
+button{
+padding:8px 12px;
+border:none;
+border-radius:10px;
+background:#7209b7;
+color:white;
+cursor:pointer;
+}
+
+
+#abrirFormulario{
+display:block;
+margin:40px auto;
+padding:12px 20px;
+background:#8642b3;
+}
+
+
+.modal{
+display:none;
+position:fixed;
+top:0; left:0;
+width:100%; height:100%;
+background:rgba(106,97,119,0.7);
+justify-content:center;
+align-items:center;
+}
+
+.modal-contenido{
+background:#867ab4;
+padding:30px;
+border-radius:15px;
+width:300px;
+text-align:center;
+position:relative;
+}
+
+.cerrar{
+position:absolute;
+top:10px; right:15px;
+font-size:25px;
+cursor:pointer;
+}
+
+.formulario{
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+
+.formulario input, .formulario select{
+padding:12px;
+border:none;
+border-radius:10px;
+background:#e7b8b8;
+}
+
+
+#topBtn{
+position:fixed;
+bottom:20px;
+right:20px;
+display:none;
+background:#7c7486;
+padding:12px;
+border-radius:50%;
+cursor:pointer;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#111;
+}
